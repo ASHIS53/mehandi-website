@@ -10,5 +10,6 @@ import './styles/tokens.css'
 import './styles/shell.css'
 import './styles/gallery.css'
 import './styles/booking.css'
+import './styles/fx.css'
 import App from './App.jsx'
 createRoot(document.getElementById('root')).render(<App />)

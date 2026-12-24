@@ -1,5 +1,8 @@
 import React from 'react'
 import useReveal from './lib/useReveal.js'
+import useFx from './lib/useFx.js'
+import Marquee from './components/Marquee.jsx'
+import MobileBar from './components/MobileBar.jsx'
 import Nav from './components/Nav.jsx'
 import Hero from './components/Hero.jsx'
 import About from './components/About.jsx'
@@ -16,12 +19,15 @@ import Footer from './components/Footer.jsx'
 
 export default function App() {
   useReveal()
+  useFx()
   return (
     <>
       <a className="skip" href="#gallery">Skip to gallery</a>
+      <span className="sp" aria-hidden="true" />
       <Nav />
       <main>
         <Hero />
+        <Marquee />
         <About />
         <Collection />
         <Gallery />
@@ -34,6 +40,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <MobileBar />
     </>
   )
 }
