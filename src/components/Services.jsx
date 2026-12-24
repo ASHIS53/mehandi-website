@@ -3,13 +3,12 @@ import { src, srcSet, byId } from '../lib/img.js'
 import { wa } from '../data/site.js'
 
 export const SERVICES = [
-  { name: 'Bridal Mehndi', img: 'i42', text: 'Full-hand and full-arm bridal designs, drawn with fine traditional detailing for your ceremony.' },
-  { name: 'Engagement Mehndi', img: 'i25', text: 'Elegant, graceful designs to set the tone for the celebrations ahead.' },
-  { name: 'Wedding Guest Mehndi', img: 'i37', text: 'Beautiful designs for family and friends, applied with care so everyone is ready to celebrate.' },
-  { name: 'Family Packages', img: 'i28', text: 'Coordinated mehndi for the whole family, planned together around your event.' },
-  { name: 'Arabic Mehndi', img: 'i07', text: 'Flowing, open Arabic patterns with a clean, contemporary finish.' },
-  { name: 'Destination Wedding Bookings', img: 'i29', text: 'Mehndi artistry for weddings away from home. Enquire with your city and dates.' },
-  { name: 'Customised Designs', img: 'i19', text: 'Motifs, names and stories drawn into a design made only for you.' },
+  { name: 'Bridal Mehndi', img: 'i42', text: 'Beautiful and detailed bridal designs for your dream wedding.' },
+  { name: 'Engagement Mehndi', img: 'i25', text: 'Special and elegant designs for your engagement ceremony.' },
+  { name: 'Wedding Mehndi', img: 'i37', text: 'Traditional and modern mehndi designs for wedding celebrations.' },
+  { name: 'Party Mehndi', img: 'i28', text: 'Stylish and attractive designs for parties and special functions.' },
+  { name: 'Normal Mehndi', img: 'i16', text: 'Simple, beautiful and elegant mehndi designs.' },
+  { name: 'Arabic Mehndi', img: 'i17', text: 'Gorgeous Arabic patterns with stylish floral designs.' },
 ]
 
 export default function Services() {

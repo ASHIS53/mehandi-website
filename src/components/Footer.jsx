@@ -12,15 +12,11 @@ const NAV = [
 ]
 const SERVICES = [
   'Bridal Mehndi',
-  'Wedding Mehndi',
   'Engagement Mehndi',
+  'Wedding Mehndi',
+  'Party Mehndi',
+  'Normal Mehndi',
   'Arabic Mehndi',
-  'Traditional Mehndi',
-  'Rajasthani Mehndi',
-  'Modern Mehndi',
-  'Hands & Feet',
-  'Family & Guest Mehndi',
-  'Destination Bookings',
 ]
 
 export default function Footer() {

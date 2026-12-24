@@ -19,7 +19,7 @@ export default function Contact() {
           <div className="ct-row"><dt>WhatsApp</dt><dd><a className="ct-a" href={wa()} target="_blank" rel="noopener noreferrer">{fmt(SITE.whatsappNumber)}</a></dd></div>
           <div className="ct-row"><dt>Email</dt><dd><a className="ct-a ct-mail" href={mail}>{SITE.email}</a></dd></div>
           <div className="ct-row"><dt>Availability</dt><dd>{SITE.availability}</dd></div>
-          <div className="ct-row"><dt>Service area</dt><dd>Weddings and destination bookings &mdash; enquire for your city</dd></div>
+          <div className="ct-row"><dt>Home service</dt><dd>Available. We can come to you.</dd></div>
           {social.length > 0 && (
             <div className="ct-row"><dt>Follow</dt><dd className="ct-soc">{social.map(([n, u]) => <a key={n} className="ct-a" href={u} target="_blank" rel="noopener noreferrer">{n}</a>)}</dd></div>
           )}

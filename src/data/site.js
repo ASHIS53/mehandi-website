@@ -1,7 +1,7 @@
 // Verified business details supplied by the owner. Do not invent anything else.
 export const SITE = {
   name: 'Raj Mehndi Artist',
-  tagline: 'Bridal Mehndi',
+  tagline: 'Every Design Has a Story, Every Occasion Deserves Beautiful Mehndi.',
   callNumber: '7416514948',
   whatsappNumber: '8193914948',
   email: 'rajmehndiartist90@gmail.com',

@@ -1,12 +1,12 @@
 import React from 'react'
 
 const POINTS = [
-  ['Intricate detailing', 'Fine linework and dense, patient patterns, drawn by hand.'],
-  ['Personalised bridal designs', 'Your story, your outfit and your ceremony shape the design.'],
-  ['Traditional and contemporary styles', 'From classic bridal motifs to modern Arabic and minimal work.'],
-  ['Attention to detail', 'Every curve, edge and finish is checked before we call it done.'],
-  ['Wedding and destination bookings', 'Available for weddings in your city and for destination celebrations.'],
-  ['Available 24 x 7', 'Reach us any day, at any hour, for your enquiry.'],
+  ['Professional mehndi artist', 'Careful, skilled work for every design, big or small.'],
+  ['Traditional and modern designs', 'Classic bridal motifs and stylish contemporary patterns, side by side.'],
+  ['Customer satisfaction', 'We want you to love your mehndi on the day and long after.'],
+  ['Quality service', 'Neat, patient application with attention to every detail.'],
+  ['Affordable prices', 'Beautiful mehndi that is fair on your budget. Enquire for pricing.'],
+  ['Home service available', 'We can come to you. Available 24 hours, 7 days a week.'],
 ]
 
 export default function Why() {

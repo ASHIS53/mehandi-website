@@ -46,7 +46,7 @@ export default function About() {
             Every bride receives a personalised design, composed around her outfit, her hands and the character of her day. Traditional motifs sit beside contemporary lines, with the fine detailing of Arabic and the rich storytelling of Rajasthani styles.
           </p>
           <p className="ab-p rv" style={{ '--d': '.3s' }}>
-            Available for weddings, engagements and family celebrations, and for destination bookings wherever your ceremony takes you.
+            Available for weddings, engagements, parties and special functions, with home service available. Open 24 hours, 7 days a week.
           </p>
           <ul className="ab-styles rv" aria-label="Mehndi styles" style={{ '--d': '.35s' }}>
             {STYLES.map((s) => (

@@ -2,7 +2,7 @@ import React, { useState, useRef } from 'react'
 import { wa } from '../data/site.js'
 import { SERVICES } from './Services.jsx'
 
-const EVENTS = ['Wedding', 'Engagement', 'Sangeet/Mehndi function', 'Family/Guests', 'Other']
+const EVENTS = ['Wedding', 'Engagement', 'Party / Function', 'Other']
 const EMPTY = { name: '', phone: '', date: '', event: '', location: '', service: '', people: '', details: '' }
 const clean = (s, max = 200) => String(s).replace(/[<>\u0000-\u001F\u007F]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, max)
 const todayStr = () => { const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 10) }
