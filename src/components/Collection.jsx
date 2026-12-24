@@ -33,7 +33,7 @@ export default function Collection() {
             const g = byId[s.id]
             return (
               <li key={s.t} className={`co-card co-k-${s.cls} rv`} style={{ '--d': `${(i % 3) * 0.12}s` }}>
-                <button type="button" className="co-btn" onClick={() => goGallery(s.cat)} aria-label={`Explore ${s.t} in the gallery`}>
+                <button type="button" className="co-btn" onClick={() => goGallery(s.cat)}>
                   <span className="co-img" style={{ backgroundColor: g.color }}>
                     <img src={src(s.id, 480)} srcSet={srcSet(s.id)} sizes="(min-width:900px) 30vw, 90vw" width={g.w} height={g.h} alt={g.alt} loading="lazy" decoding="async" />
                   </span>

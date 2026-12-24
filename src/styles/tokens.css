@@ -1,5 +1,5 @@
 :root{
-  --ivory:#F8F4ED; --champagne:#EDE2D0; --espresso:#292019; --gold:#AD8B55; --burgundy:#672D35; --forest:#202B24;
+  --ivory:#F8F4ED; --champagne:#EDE2D0; --espresso:#292019; --gold:#AD8B55; --gold-ink:#7C5E2C; --burgundy:#672D35; --forest:#202B24;
   --ink:var(--espresso); --muted:#6f6254; --line:rgba(41,32,25,.14);
   --serif:"Cormorant Garamond","Noto Serif Devanagari",Georgia,"Times New Roman",serif;
   --sans:"Jost",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",Arial,sans-serif;
@@ -17,7 +17,7 @@ ul,ol{padding:0;list-style:none}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:var(--pad)}
 .sec{padding-block:var(--section)}
-.eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-ink);font-weight:600}.dark .eyebrow{color:var(--gold)}
 .h-display{font-family:var(--serif);font-weight:500;line-height:1.04;letter-spacing:-.01em}
 .h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.1rem,5.2vw,4.2rem);line-height:1.08;letter-spacing:-.01em}
 .h2 em{font-style:italic;color:var(--burgundy)}
@@ -25,7 +25,7 @@ ul,ol{padding:0;list-style:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:48px;padding:0 28px;border-radius:999px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;transition:background .35s var(--ease),color .35s var(--ease),transform .35s var(--ease),border-color .35s}
 .btn:active{transform:scale(.97)}
 .btn-solid{background:var(--espresso);color:var(--ivory)}.btn-solid:hover{background:var(--burgundy)}
-.btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:var(--burgundy)}
+.btn-gold{background:var(--gold);color:var(--espresso)}.btn-gold:hover{color:#fff}.btn-gold:hover{background:var(--burgundy)}
 .btn-line{border:1px solid currentColor}.btn-line:hover{background:var(--espresso);color:var(--ivory);border-color:var(--espresso)}
 .btn-light{border:1px solid rgba(255,255,255,.7);color:#fff}.btn-light:hover{background:#fff;color:var(--espresso)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

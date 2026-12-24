@@ -1,8 +1,7 @@
 /* 2026 polish layer: scroll-driven motion, marquee, magnetic buttons, mobile action bar */
 
 /* ---- hero: larger measure, calmer headline ---- */
-.hr-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
-.hr-copy{max-width:720px}
+@media(min-width:901px){.hr-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}.hr-copy{max-width:720px}}
 .hr-title{font-size:clamp(2.5rem,5.1vw,5rem);line-height:1.04}
 .hr-title em{display:inline}
 @media(max-width:900px){.hr-title em{display:block}}
@@ -33,9 +32,6 @@
   .hr-f3{animation:hr-frame 1.2s var(--ease) .65s forwards,par-b linear both;animation-timeline:auto,scroll(root block);animation-range:normal,0 90vh}
   @keyframes par-a{to{translate:0 -70px}}
   @keyframes par-b{to{translate:0 -120px}}
-  .co-img img,.gl-tile img{animation:img-par linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
-  @keyframes img-par{from{scale:1.12;translate:0 3%}to{scale:1.12;translate:0 -3%}}
-  .co-btn:hover .co-img img{scale:1.18}
 }
 
 /* ---- line-draw ornament ---- */
@@ -63,7 +59,7 @@
 /* ---- sticky mobile action bar ---- */
 .mb{display:none}
 @media(max-width:760px){
-  .mb{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:80;display:flex;gap:10px;padding:8px;border-radius:999px;background:rgba(41,32,25,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 14px 34px -10px rgba(0,0,0,.5);animation:mb-in .7s var(--ease) 1.2s both}
+  .mb{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:80;display:flex;gap:10px;padding:8px;border-radius:999px;background:rgba(41,32,25,.96);box-shadow:0 14px 34px -10px rgba(0,0,0,.5);animation:mb-in .7s var(--ease) 1.2s both}
   .mb-a{flex:1;text-align:center;padding:13px 10px;border-radius:999px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
   .mb-call{color:var(--ivory);border:1px solid rgba(248,244,237,.35)}
   .mb-wa{background:var(--gold);color:var(--espresso)}
@@ -75,3 +71,7 @@
   .mq-track{animation:none;overflow-x:auto}
   .hr-art{transform:none}
 }
+
+/* ---- performance: paint the LCP image at once, defer off-screen sections ---- */
+.hr-main,.hr-arch{opacity:1;animation:none}
+main>section:not(.hr){content-visibility:auto;contain-intrinsic-size:auto 900px}

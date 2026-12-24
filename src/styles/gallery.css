@@ -8,7 +8,7 @@ img{height:auto}
 .co-img{display:block;overflow:hidden;background:var(--champagne)}
 .co-img img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform 1.1s var(--ease)}
 .co-txt{display:grid;gap:4px;padding-top:14px}
-.co-no{font-size:.7rem;letter-spacing:.3em;color:var(--gold);font-weight:600}
+.co-no{font-size:.7rem;letter-spacing:.3em;color:var(--gold-ink);font-weight:600}
 .co-t{font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,2rem);line-height:1.1;transition:transform .5s var(--ease)}
 .co-d{font-size:.9rem;color:var(--muted);max-width:30em}
 .co-x{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--burgundy);margin-top:6px}

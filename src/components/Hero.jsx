@@ -61,7 +61,7 @@ export default function Hero() {
           <Frame id="i42" cls="hr-main" sizes="(max-width:760px) 82vw, 42vw" eager />
           <Frame id="i20" cls="hr-f2" sizes="(max-width:760px) 34vw, 18vw" />
           <Frame id="i16" cls="hr-f3" sizes="(max-width:760px) 30vw, 16vw" />
-          <Frame id="i25" cls="hr-f4" sizes="(max-width:760px) 30vw, 16vw" />
+          <Frame id="i09" cls="hr-f4" sizes="(max-width:760px) 30vw, 16vw" />
         </div>
       </div>
 
