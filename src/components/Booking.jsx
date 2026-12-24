@@ -31,18 +31,18 @@ function buildMessage(f) {
   const d = new Date(f.date + 'T00:00:00')
   const date = isNaN(d) ? f.date : d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })
   const lines = [
-    'Hello Raj Mehndi Artist, I would like to enquire about a booking.', '',
-    `Name: ${clean(f.name, 80)}`,
-    `Phone: ${normPhone(f.phone)}`,
+    'Namaste Raj Mehndi Artist ji, mujhe mehndi booking ke baare mein jaankari chahiye.', '',
+    `Naam: ${clean(f.name, 80)}`,
+    `Phone number: ${normPhone(f.phone)}`,
     `Event: ${f.event}`,
-    `Date: ${date}`,
-    `Location: ${clean(f.location, 120)}`,
-    `Service: ${f.service}`,
-    `Number of people: ${Number(f.people)}`,
+    `Tareekh: ${date}`,
+    `Jagah: ${clean(f.location, 120)}`,
+    `Mehndi ki type: ${f.service}`,
+    `Kitne log: ${Number(f.people)}`,
   ]
   const det = clean(f.details, 500)
-  if (det) lines.push(`Details: ${det}`)
-  lines.push('', 'Thank you.')
+  if (det) lines.push(`Aur jaankari: ${det}`)
+  lines.push('', 'Dhanyavaad.')
   return lines.join('\n')
 }
 

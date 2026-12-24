@@ -54,7 +54,7 @@ export default function Footer() {
             <h2 className="ft-h">Contact</h2>
             <ul>
               <li><a href={tel}>Call {fmt(SITE.callNumber)}</a></li>
-              <li><a href={wa('Hello, I would like to enquire about bridal mehndi.')} target="_blank" rel="noopener noreferrer">WhatsApp {fmt(SITE.whatsappNumber)}</a></li>
+              <li><a href={wa('Namaste, mujhe bridal mehndi ke baare mein jaankari chahiye.')} target="_blank" rel="noopener noreferrer">WhatsApp {fmt(SITE.whatsappNumber)}</a></li>
               <li><a className="ft-mail" href={mail}>{SITE.email}</a></li>
               <li className="ft-av">{SITE.availability}</li>
             </ul>
