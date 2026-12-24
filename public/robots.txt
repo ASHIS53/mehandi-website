@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ashis53.github.io/mehandi-website/sitemap.xml

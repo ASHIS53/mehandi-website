@@ -1,0 +1,386 @@
+[
+ {
+  "id": "i42",
+  "cat": "bridal",
+  "alt": "Bridal mehndi on both forearms, fine traditional detailing",
+  "w": 959,
+  "h": 1280,
+  "widths": [
+   480,
+   800
+  ],
+  "color": "#bda182"
+ },
+ {
+  "id": "i20",
+  "cat": "bridal",
+  "alt": "Bride in teal lehenga showing intricate mehndi on hands and forearm",
+  "w": 736,
+  "h": 920,
+  "widths": [
+   480
+  ],
+  "color": "#b1724a"
+ },
+ {
+  "id": "i22",
+  "cat": "bridal",
+  "alt": "Bride framing her face with a fully detailed mehndi hand",
+  "w": 736,
+  "h": 920,
+  "widths": [
+   480
+  ],
+  "color": "#a86a4a"
+ },
+ {
+  "id": "i23",
+  "cat": "bridal",
+  "alt": "Bride seated at her mehndi ceremony with full-arm mehndi",
+  "w": 736,
+  "h": 920,
+  "widths": [
+   480
+  ],
+  "color": "#a15c6f"
+ },
+ {
+  "id": "i24",
+  "cat": "bridal",
+  "alt": "Bride resting hands with detailed full-hand mehndi on floral lehenga",
+  "w": 736,
+  "h": 920,
+  "widths": [
+   480
+  ],
+  "color": "#9b5b6e"
+ },
+ {
+  "id": "i25",
+  "cat": "bridal",
+  "alt": "Bride presenting a richly patterned mehndi hand",
+  "w": 736,
+  "h": 920,
+  "widths": [
+   480
+  ],
+  "color": "#b86b3f"
+ },
+ {
+  "id": "i29",
+  "cat": "bridal",
+  "alt": "Bride under a floral arch with mehndi on both hands",
+  "w": 736,
+  "h": 981,
+  "widths": [
+   480
+  ],
+  "color": "#ab6554"
+ },
+ {
+  "id": "i31",
+  "cat": "bridal",
+  "alt": "Bride raising her mehndi hand in front of a marigold backdrop",
+  "w": 736,
+  "h": 981,
+  "widths": [
+   480
+  ],
+  "color": "#a3614f"
+ },
+ {
+  "id": "i38",
+  "cat": "bridal",
+  "alt": "Smiling bride with mehndi on hand at a wedding function",
+  "w": 1154,
+  "h": 1536,
+  "widths": [
+   480,
+   800
+  ],
+  "color": "#7f5849"
+ },
+ {
+  "id": "i40",
+  "cat": "bridal",
+  "alt": "Bride covering her face with a mehndi hand at an evening ceremony",
+  "w": 1154,
+  "h": 1536,
+  "widths": [
+   480,
+   800
+  ],
+  "color": "#7f665b"
+ },
+ {
+  "id": "i30",
+  "cat": "bridal",
+  "alt": "Bride with detailed mehndi on her forearm in a floral setting",
+  "w": 736,
+  "h": 920,
+  "widths": [
+   480
+  ],
+  "color": "#8b5f48"
+ },
+ {
+  "id": "i06",
+  "cat": "bridal",
+  "alt": "Bride admiring bracelet-style mehndi on her upper arm",
+  "w": 736,
+  "h": 981,
+  "widths": [
+   480
+  ],
+  "color": "#644949"
+ },
+ {
+  "id": "i36",
+  "cat": "bridal",
+  "alt": "Detailed full-arm mehndi on a bride seated outdoors",
+  "w": 1229,
+  "h": 1536,
+  "widths": [
+   480,
+   800
+  ],
+  "color": "#5c5847"
+ },
+ {
+  "id": "i16",
+  "cat": "hands",
+  "alt": "Both palms with dense traditional bridal mehndi",
+  "w": 736,
+  "h": 881,
+  "widths": [
+   480
+  ],
+  "color": "#887162"
+ },
+ {
+  "id": "i17",
+  "cat": "hands",
+  "alt": "Floral and paisley mehndi on the backs of both hands",
+  "w": 735,
+  "h": 730,
+  "widths": [
+   480
+  ],
+  "color": "#676a63"
+ },
+ {
+  "id": "i18",
+  "cat": "hands",
+  "alt": "Intricate lattice and floral mehndi on both hands",
+  "w": 736,
+  "h": 887,
+  "widths": [
+   480
+  ],
+  "color": "#9b8977"
+ },
+ {
+  "id": "i19",
+  "cat": "hands",
+  "alt": "Hands with mehndi showing a bride-and-groom motif",
+  "w": 736,
+  "h": 981,
+  "widths": [
+   480
+  ],
+  "color": "#867a6e"
+ },
+ {
+  "id": "i21",
+  "cat": "hands",
+  "alt": "Both palms with bold floral mehndi in rich dark stain",
+  "w": 720,
+  "h": 810,
+  "widths": [
+   480
+  ],
+  "color": "#8b6c55"
+ },
+ {
+  "id": "i02",
+  "cat": "hands",
+  "alt": "Client showing a detailed mehndi hand and forearm",
+  "w": 735,
+  "h": 980,
+  "widths": [
+   480
+  ],
+  "color": "#9b8076"
+ },
+ {
+  "id": "i07",
+  "cat": "hands",
+  "alt": "Geometric and floral mehndi on hand and forearm",
+  "w": 735,
+  "h": 978,
+  "widths": [
+   480
+  ],
+  "color": "#aea498"
+ },
+ {
+  "id": "i09",
+  "cat": "hands",
+  "alt": "Full-arm mehndi on a client in a pink outfit",
+  "w": 736,
+  "h": 901,
+  "widths": [
+   480
+  ],
+  "color": "#c09a97"
+ },
+ {
+  "id": "i11",
+  "cat": "hands",
+  "alt": "Client showing mehndi on both hands",
+  "w": 736,
+  "h": 920,
+  "widths": [
+   480
+  ],
+  "color": "#826e64"
+ },
+ {
+  "id": "i15",
+  "cat": "hands",
+  "alt": "Mehndi on hands and arms against a coral wall",
+  "w": 736,
+  "h": 920,
+  "widths": [
+   480
+  ],
+  "color": "#b16663"
+ },
+ {
+  "id": "i28",
+  "cat": "guests",
+  "alt": "Mother and daughter with matching full-arm mehndi",
+  "w": 720,
+  "h": 900,
+  "widths": [
+   480
+  ],
+  "color": "#bea179"
+ },
+ {
+  "id": "i26",
+  "cat": "guests",
+  "alt": "Playful group shot with many mehndi-decorated arms",
+  "w": 735,
+  "h": 897,
+  "widths": [
+   480
+  ],
+  "color": "#5f544a"
+ },
+ {
+  "id": "i37",
+  "cat": "guests",
+  "alt": "Family and friends showing their mehndi hands together",
+  "w": 736,
+  "h": 980,
+  "widths": [
+   480
+  ],
+  "color": "#8d7957"
+ },
+ {
+  "id": "i01",
+  "cat": "atwork",
+  "alt": "Artist applying mehndi at an outdoor wedding function",
+  "w": 716,
+  "h": 932,
+  "widths": [
+   480
+  ],
+  "color": "#69584e"
+ },
+ {
+  "id": "i03",
+  "cat": "atwork",
+  "alt": "Two artists applying mehndi on a bride at her ceremony",
+  "w": 1448,
+  "h": 1086,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "color": "#b3a160"
+ },
+ {
+  "id": "i04",
+  "cat": "atwork",
+  "alt": "Artists applying mehndi on hands and feet at a wedding",
+  "w": 736,
+  "h": 920,
+  "widths": [
+   480
+  ],
+  "color": "#8144a6"
+ },
+ {
+  "id": "i13",
+  "cat": "atwork",
+  "alt": "Artist applying mehndi to a guest",
+  "w": 1213,
+  "h": 1296,
+  "widths": [
+   480,
+   800
+  ],
+  "color": "#9d7171"
+ },
+ {
+  "id": "i32",
+  "cat": "atwork",
+  "alt": "Artists working on mehndi at a wedding function",
+  "w": 1268,
+  "h": 1236,
+  "widths": [
+   480,
+   800
+  ],
+  "color": "#8d6841"
+ },
+ {
+  "id": "i33",
+  "cat": "atwork",
+  "alt": "Artist applying mehndi on a bride",
+  "w": 1268,
+  "h": 1240,
+  "widths": [
+   480,
+   800
+  ],
+  "color": "#b38594"
+ },
+ {
+  "id": "i34",
+  "cat": "atwork",
+  "alt": "Artist applying mehndi on a bride in front of a floral backdrop",
+  "w": 736,
+  "h": 981,
+  "widths": [
+   480
+  ],
+  "color": "#855753"
+ },
+ {
+  "id": "i35",
+  "cat": "atwork",
+  "alt": "Artist applying detailed mehndi on a client",
+  "w": 1229,
+  "h": 1536,
+  "widths": [
+   480,
+   800
+  ],
+  "color": "#a7757d"
+ }
+]
